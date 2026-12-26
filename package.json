@@ -1,7 +1,7 @@
 {
   "name": "capacitor-plugin-rfid",
   "version": "0.1.0",
-  "description": "Read RFID",
+  "description": "Capacitor plugin to read UHF RFID tags on Chainway C72 devices",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
@@ -29,7 +29,11 @@
     "capacitor",
     "plugin",
     "native",
-    "rfid"
+    "rfid",
+    "uhf",
+    "chainway",
+    "ionic",
+    "android"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
